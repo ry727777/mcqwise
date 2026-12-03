@@ -1,0 +1,4005 @@
+{
+ "name": "C Language",
+ "topics": [
+  "Data Types",
+  "Pointers",
+  "Loops",
+  "String",
+  "Function",
+  "Basic",
+  "Operator",
+  "Array"
+ ],
+ "questions": [
+  {
+   "id": "c-language-10",
+   "q": "Which keyword is used to exit a loop immediately?",
+   "options": [
+    "exit",
+    "stop",
+    "break",
+    "continue"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-11",
+   "q": "Which header file is required for printf() in C?",
+   "options": [
+    "stdlib.h",
+    "stdio.h",
+    "string.h",
+    "conio.h"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-13",
+   "q": "What is the size of int on most modern 32/64-bit systems?",
+   "options": [
+    "1 byte",
+    "2 bytes",
+    "4 bytes",
+    "8 bytes"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-19",
+   "q": "Which of the following are valid loop constructs in C?",
+   "options": [
+    "for",
+    "while",
+    "foreach",
+    "do-while"
+   ],
+   "multi": true,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-29",
+   "q": "Which keyword is used to exit a loop immediately?",
+   "options": [
+    "exit",
+    "stop",
+    "break",
+    "continue"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-31",
+   "q": "Which of the following are the three loop statements in C language?",
+   "options": [
+    "for, while, do-while",
+    "for, if, while",
+    "while, switch, do-while",
+    "for, foreach, while"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-33",
+   "q": "What is the output of the following code?\n\nint i;\nfor(i = 1; i <= 5; i++)\n    printf(\"%d \", i);",
+   "options": [
+    "0 1 2 3 4",
+    "1 2 3 4",
+    "2 3 4 5",
+    "1 2 3 4 5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-35",
+   "q": "What is the output of the following code?\n\nint i;\nfor(i = 5; i >= 1; i--)\n    printf(\"%d \", i);",
+   "options": [
+    "1 2 3 4 5",
+    "5 4 3 2",
+    "5 4 3 2 1",
+    "4 3 2 1 0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-37",
+   "q": "What is the output of the following code?\n\nint i = 1;\nwhile(i <= 3)\n{\n    printf(\"%d \", i);\n    i++;\n}",
+   "options": [
+    "1 2 3 4",
+    "1 2 3",
+    "0 1 2",
+    "2 3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-39",
+   "q": "Which loop in C is guaranteed to execute its body at least once, even if the condition is false?",
+   "options": [
+    "for loop",
+    "do-while loop",
+    "while loop",
+    "None of these"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-41",
+   "q": "How many times will the loop body execute?\n\nint i;\nfor(i = 0; i < 5; i++)\n{\n    printf(\"C\");\n}",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "Infinite times"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-43",
+   "q": "What is the correct order of the three parts inside a for loop's parentheses?",
+   "options": [
+    "condition; initialization; increment/decrement",
+    "increment/decrement; condition; initialization",
+    "initialization; increment/decrement; condition",
+    "initialization; condition; increment/decrement"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-45",
+   "q": "What is the output of the following code?\n\nint i;\nfor(i = 2; i <= 10; i += 2)\n    printf(\"%d \", i);",
+   "options": [
+    "2 4 6 8",
+    "1 3 5 7 9",
+    "2 4 6 8 10",
+    "2 3 4 5 6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-47",
+   "q": "What is the output of the following code?\n\nint i, sum = 0;\nfor(i = 1; i <= 5; i++)\n    sum = sum + i;\nprintf(\"%d\", sum);",
+   "options": [
+    "10",
+    "14",
+    "15",
+    "5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-49",
+   "q": "What will the following code do?\n\nwhile(1)\n{\n    printf(\"Hello \");\n}",
+   "options": [
+    "Print Hello once",
+    "Print Hello forever (infinite loop)",
+    "Print nothing",
+    "Give a compile-time error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-51",
+   "q": "What is the output of the following code? (Assume nothing else is printed)\n\nint i = 10;\nwhile(i < 5)\n{\n    printf(\"Hi\");\n}\nprintf(\"End\");",
+   "options": [
+    "End",
+    "HiEnd",
+    "Hi",
+    "Nothing is printed"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-53",
+   "q": "What is the output of the following code?\n\nint i = 5;\ndo\n{\n    printf(\"%d \", i);\n    i++;\n} while(i < 3);",
+   "options": [
+    "Nothing is printed",
+    "5 6",
+    "5 6 7",
+    "5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-55",
+   "q": "Which statement is used to exit from a loop immediately?",
+   "options": [
+    "continue",
+    "exit loop",
+    "stop",
+    "break"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-57",
+   "q": "What is the problem with the following code?\n\nint i = 1;\nwhile(i <= 3)\n{\n    printf(\"%d \", i);\n}",
+   "options": [
+    "It prints 1 2 3",
+    "It prints nothing",
+    "It is an infinite loop because i is never changed",
+    "It gives a syntax error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-59",
+   "q": "How many times is \"Hello\" printed?\n\nint i;\nfor(i = 0; i <= 3; i++)\n    printf(\"Hello \");",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "Infinite times"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-61",
+   "q": "What is the value of i printed at the end?\n\nint i;\nfor(i = 0; i < 5; i++)\n{\n}\nprintf(\"%d\", i);",
+   "options": [
+    "5",
+    "4",
+    "0",
+    "6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-63",
+   "q": "Which of the following loops are entry-controlled loops (condition is checked before the body)?",
+   "options": [
+    "for and while",
+    "do-while only",
+    "for and do-while",
+    "while and do-while"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-65",
+   "q": "What is the output of the following code?\n\nint i, f = 1;\nfor(i = 1; i <= 4; i++)\n    f = f * i;\nprintf(\"%d\", f);",
+   "options": [
+    "10",
+    "12",
+    "120",
+    "24"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-67",
+   "q": "What is the output of the following code?\n\nint i;\nfor(i = 1; i <= 3; i++)\n    printf(\"%d \", 3 * i);",
+   "options": [
+    "1 2 3",
+    "3 6 9 12",
+    "3 6 9",
+    "3 5 7"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-69",
+   "q": "Which statement skips the remaining statements of the current iteration and goes to the next iteration of the loop?",
+   "options": [
+    "break",
+    "continue",
+    "skip",
+    "goto end"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-71",
+   "q": "What is the output of the following code? (Digit sum using while loop)\n\nint n = 123, sum = 0, d;\nwhile(n > 0)\n{\n    d = n % 10;\n    sum = sum + d;\n    n = n / 10;\n}\nprintf(\"%d\", sum);",
+   "options": [
+    "123",
+    "6",
+    "321",
+    "3"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-73",
+   "q": "What is the output of the following code? (Reverse of a number)\n\nint n = 123, rev = 0;\nwhile(n > 0)\n{\n    rev = rev * 10 + n % 10;\n    n = n / 10;\n}\nprintf(\"%d\", rev);",
+   "options": [
+    "321",
+    "123",
+    "6",
+    "312"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-75",
+   "q": "What does the following program count?\n\nint n = 4567, count = 0;\nwhile(n != 0)\n{\n    count++;\n    n = n / 10;\n}\nprintf(\"%d\", count);",
+   "options": [
+    "The sum of digits (prints 22)",
+    "The last digit (prints 7)",
+    "The reverse of n (prints 7654)",
+    "The number of digits in n (prints 4)"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-77",
+   "q": "What is the output of the following code?\n\nint i;\nfor(i = 1; i <= 10; i++)\n{\n    if(i % 2 == 0)\n        continue;\n    printf(\"%d \", i);\n}",
+   "options": [
+    "2 4 6 8 10",
+    "1 2 3 4 5 6 7 8 9 10",
+    "1 3 5 7 9",
+    "1 3 5 7 9 11"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-79",
+   "q": "What is the output of the following code?\n\nint i;\nfor(i = 1; i <= 10; i++)\n{\n    if(i == 4)\n        break;\n    printf(\"%d \", i);\n}",
+   "options": [
+    "1 2 3 4",
+    "4 5 6 7 8 9 10",
+    "1 2 3",
+    "1 2 3 5 6 7 8 9 10"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-81",
+   "q": "What is the output of the following code?\n\nint i;\nfor(i = 0; i < 3; i++);\nprintf(\"A\");",
+   "options": [
+    "AAA",
+    "A",
+    "Nothing is printed",
+    "Compile-time error"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-83",
+   "q": "What is the output of the following code?\n\nint i, sum = 0;\nfor(i = 1; i <= 10; i++)\n{\n    if(i % 2 == 0)\n        sum += i;\n}\nprintf(\"%d\", sum);",
+   "options": [
+    "30",
+    "55",
+    "25",
+    "15"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-85",
+   "q": "What is the output of the following code?\n\nint n = 3;\ndo\n{\n    printf(\"%d \", n);\n    n--;\n} while(n > 0);",
+   "options": [
+    "3 2 1 0",
+    "1 2 3",
+    "3 2",
+    "3 2 1"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-87",
+   "q": "What is the output of the following code?\n\nint i = 3;\nwhile(i--)\n    printf(\"%d \", i);",
+   "options": [
+    "3 2 1",
+    "3 2 1 0",
+    "2 1",
+    "2 1 0"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-89",
+   "q": "What is the output of the following code?\n\nint i, sum = 0;\nfor(i = 1; i <= 5; i++)\n    sum += i * i;\nprintf(\"%d\", sum);",
+   "options": [
+    "15",
+    "30",
+    "55",
+    "25"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-91",
+   "q": "Number 121 is reversed using a while loop and stored in rev, while the original number is saved in a variable temp. Which condition correctly checks for a palindrome?",
+   "options": [
+    "if(temp != rev)",
+    "if(temp == rev)",
+    "if(temp > rev)",
+    "if(temp + rev == 0)"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-93",
+   "q": "How many numbers between 1 and 20 will be counted by the following code?\n\nint i, count = 0;\nfor(i = 1; i <= 20; i++)\n{\n    if(i % 3 == 0)\n        count++;\n}\nprintf(\"%d\", count);",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "20"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-95",
+   "q": "What is the output of the following code? (Fibonacci series)\n\nint a = 0, b = 1, c, i;\nfor(i = 1; i <= 5; i++)\n{\n    printf(\"%d \", a);\n    c = a + b;\n    a = b;\n    b = c;\n}",
+   "options": [
+    "0 1 1 2 3",
+    "1 1 2 3 5",
+    "0 1 2 3 4",
+    "0 1 1 2 3 5"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-97",
+   "q": "What is the output of the following code?\n\nint i = 1;\nwhile(i <= 10)\n{\n    printf(\"%d \", i);\n    i = i + 3;\n}",
+   "options": [
+    "1 4 7",
+    "1 3 5 7 9",
+    "4 7 10",
+    "1 4 7 10"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-99",
+   "q": "How many times does the number 6 get divided evenly (i.e. how many divisors does 6 have) as counted below?\n\nint i, n = 6, count = 0;\nfor(i = 1; i <= n; i++)\n{\n    if(n % i == 0)\n        count++;\n}\nprintf(\"%d\", count);",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-101",
+   "q": "What is the output of the following code?\n\nint i;\nfor(i = 1; i <= 3; i++)\n{\n    printf(\"%d \", i);\n    i++;\n}",
+   "options": [
+    "1 2 3",
+    "1 3",
+    "1 2",
+    "2 3"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-103",
+   "q": "What is the output of the following code?\n\nchar ch;\nfor(ch = 'a'; ch <= 'e'; ch++)\n    printf(\"%c \", ch);",
+   "options": [
+    "a b c d",
+    "a b c d e",
+    "97 98 99 100 101",
+    "A B C D E"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-105",
+   "q": "What is the output of the following code? (Power calculation)\n\nint i, result = 1;\nfor(i = 1; i <= 4; i++)\n    result = result * 2;\nprintf(\"%d\", result);",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "32"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-107",
+   "q": "How many times will the inner statement execute in total?\n\nint i, j, count = 0;\nfor(i = 1; i <= 3; i++)\n{\n    for(j = 1; j <= 4; j++)\n    {\n        count++;\n    }\n}\nprintf(\"%d\", count);",
+   "options": [
+    "7",
+    "4",
+    "3",
+    "12"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-109",
+   "q": "What is the output of the following code?\n\nint i, j;\nfor(i = 1; i <= 3; i++)\n{\n    for(j = 1; j <= i; j++)\n        printf(\"*\");\n    printf(\"\\n\");\n}",
+   "options": [
+    "***\n***\n***   (three lines of 3 stars)",
+    "***\n**\n*   (3, 2 and 1 stars)",
+    "*\n**\n***   (three lines: 1, 2 and 3 stars)",
+    "*\n*\n*   (three lines of 1 star)"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-111",
+   "q": "What is the output of the following code?\n\nint i, j;\nfor(i = 1; i <= 3; i++)\n{\n    for(j = 1; j <= 3; j++)\n    {\n        if(i == j)\n            continue;\n        printf(\"%d%d \", i, j);\n    }\n}",
+   "options": [
+    "11 22 33",
+    "12 13 23",
+    "12 13 21 23 31 32",
+    "11 12 13 21 22 23 31 32 33"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-113",
+   "q": "What is the output of the following code?\n\nint i, j;\nfor(i = 1; i <= 3; i++)\n{\n    for(j = 1; j <= 3; j++)\n    {\n        if(j == 2)\n            break;\n        printf(\"%d%d \", i, j);\n    }\n}",
+   "options": [
+    "11",
+    "11 21 31",
+    "11 12 21 22 31 32",
+    "11 13 21 23 31 33"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-115",
+   "q": "What is the output of the following code?\n\nint i, j;\nfor(i = 1; i <= 3; i++)\n{\n    for(j = 1; j <= i; j++)\n        printf(\"%d \", j);\n}",
+   "options": [
+    "1 1 2 1 2 3",
+    "1 2 3",
+    "1 1 1 2 2 3",
+    "1 2 1 2 3 3"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-117",
+   "q": "What is the output of the following code? (Armstrong number check)\n\nint n = 153, temp = 153, sum = 0, d;\nwhile(n > 0)\n{\n    d = n % 10;\n    sum = sum + d * d * d;\n    n = n / 10;\n}\nif(sum == temp)\n    printf(\"Yes\");\nelse\n    printf(\"No\");",
+   "options": [
+    "No",
+    "153",
+    "Nothing is printed",
+    "Yes"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-119",
+   "q": "What is the output of the following code?\n\nint i, sum = 0;\nfor(i = 0; i < 10; i++)\n{\n    if(i % 3 == 0)\n        continue;\n    if(i > 7)\n        break;\n    sum += i;\n}\nprintf(\"%d\", sum);",
+   "options": [
+    "22",
+    "27",
+    "45",
+    "19"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-121",
+   "q": "What is the output of the following code?\n\nint x = 5;\nwhile(x > 0)\n{\n    x -= 2;\n    printf(\"%d \", x);\n}",
+   "options": [
+    "5 3 1",
+    "3 1",
+    "3 1 -1",
+    "3 1 -1 -3"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-123",
+   "q": "How many times does the loop body execute?\n\nint i, count = 0;\nfor(i = 1; i < 100; i *= 2)\n    count++;\nprintf(\"%d\", count);",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "50"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-125",
+   "q": "What is the output of the following code?\n\nint i, j, s = 0;\nfor(i = 1; i <= 3; i++)\n{\n    for(j = 1; j <= i; j++)\n        s += j;\n}\nprintf(\"%d\", s);",
+   "options": [
+    "10",
+    "6",
+    "14",
+    "18"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-127",
+   "q": "What is printed by the following code? (GCD using while loop)\n\nint a = 12, b = 18, t;\nwhile(b != 0)\n{\n    t = b;\n    b = a % b;\n    a = t;\n}\nprintf(\"%d\", a);",
+   "options": [
+    "6",
+    "3",
+    "12",
+    "36"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-129",
+   "q": "What will happen when the following code is executed?\n\nint i = 0;\nwhile(i < 3);\n{\n    i++;\n}\nprintf(\"%d\", i);",
+   "options": [
+    "It prints 3",
+    "It prints 0",
+    "It prints 1",
+    "It runs forever (infinite loop) and prints nothing"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Loops"
+  },
+  {
+   "id": "c-language-190",
+   "q": "In C language, a string is stored as:",
+   "options": [
+    "An array of characters ending with '\\0'",
+    "A single character variable",
+    "An array of integers ending with 0",
+    "A special data type named string"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-191",
+   "q": "Which header file must be included to use string functions like strlen(), strcpy() and strcmp()?",
+   "options": [
+    "<stdio.h>",
+    "<stdlib.h>",
+    "<string.h>",
+    "<math.h>"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-192",
+   "q": "What is the output of the following code?\n\n#include <string.h>\nchar s[] = \"Hello\";\nprintf(\"%d\", strlen(s));",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "Hello"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-193",
+   "q": "What is the output of the following code?\n\nchar s[] = \"Hi\";\nprintf(\"%d\", (int)sizeof(s));",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-194",
+   "q": "Which format specifier is used to print a string using printf()?",
+   "options": [
+    "%c",
+    "%s",
+    "%d",
+    "%str"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-195",
+   "q": "What is the output of the following code?\n\nchar s[] = \"Hello\";\nprintf(\"%c\", s[1]);",
+   "options": [
+    "e",
+    "H",
+    "l",
+    "Hello"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-196",
+   "q": "Which character marks the end of a string in C?",
+   "options": [
+    "'\\n' (new line)",
+    "' ' (space)",
+    "'.' (full stop)",
+    "'\\0' (null character)"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-197",
+   "q": "Which function is used to copy one string into another string?",
+   "options": [
+    "strcat()",
+    "strcmp()",
+    "strcpy()",
+    "strlen()"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-198",
+   "q": "What does strcmp(\"abc\", \"abc\") return?\n\n#include <string.h>\nprintf(\"%d\", strcmp(\"abc\", \"abc\"));",
+   "options": [
+    "0",
+    "1",
+    "-1",
+    "true"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-199",
+   "q": "What is the output of the following code?\n\n#include <string.h>\nchar s[20] = \"Hi \";\nstrcat(s, \"All\");\nprintf(\"%s\", s);",
+   "options": [
+    "All",
+    "Hi All",
+    "Hi",
+    "All Hi"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "String"
+  },
+  {
+   "id": "c-language-200",
+   "q": "Who developed the C programming language?",
+   "options": [
+    "Dennis Ritchie",
+    "Bjarne Stroustrup",
+    "Ken Thompson",
+    "James Gosling"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-201",
+   "q": "In which company's laboratory was C developed?",
+   "options": [
+    "Microsoft Research",
+    "IBM Labs",
+    "Sun Microsystems",
+    "AT&T Bell Laboratories"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-202",
+   "q": "In which year was the C language developed?",
+   "options": [
+    "1960",
+    "1985",
+    "1972",
+    "1995"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-203",
+   "q": "Which language was the direct predecessor of C?",
+   "options": [
+    "A",
+    "B",
+    "D",
+    "Pascal"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-204",
+   "q": "Who created the B language?",
+   "options": [
+    "Dennis Ritchie",
+    "Ken Thompson",
+    "Martin Richards",
+    "Bjarne Stroustrup"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-205",
+   "q": "Why is the language named C?",
+   "options": [
+    "Because it came after the B language",
+    "Because it was created in Chicago",
+    "Because it stands for Computer",
+    "Because it was the third language by Ritchie"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-206",
+   "q": "Which popular operating system was rewritten in C language?",
+   "options": [
+    "Windows 95",
+    "MS-DOS",
+    "Android",
+    "UNIX"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-207",
+   "q": "Which famous book written by Kernighan and Ritchie was published in 1978 and became the informal standard of C?",
+   "options": [
+    "C: The Complete Reference",
+    "Let Us C",
+    "The C Programming Language",
+    "Programming in ANSI C"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-208",
+   "q": "In which year was the first ANSI standard of C (C89) released?",
+   "options": [
+    "1972",
+    "1978",
+    "1989",
+    "1999"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-209",
+   "q": "C is generally classified as which type of language?",
+   "options": [
+    "Machine language",
+    "Middle-level language",
+    "Only high-level language",
+    "Assembly language"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-210",
+   "q": "What does stdio.h stand for?",
+   "options": [
+    "Standard Input Output header",
+    "Standard Integer Output header",
+    "System Data Input Output",
+    "Standard Input Operation handler"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-211",
+   "q": "Which function is used to print output on the screen in C?",
+   "options": [
+    "scanf()",
+    "print()",
+    "display()",
+    "printf()"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-212",
+   "q": "From which function does the execution of a C program start?",
+   "options": [
+    "start()",
+    "printf()",
+    "main()",
+    "stdio()"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-213",
+   "q": "Every statement in C must end with:",
+   "options": [
+    "A colon ( : )",
+    "A semicolon ( ; )",
+    "A full stop ( . )",
+    "A comma ( , )"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-214",
+   "q": "What does return 0; at the end of main() tell the operating system?",
+   "options": [
+    "The program has an error",
+    "The program ended successfully",
+    "Print 0 on the screen",
+    "Restart the program"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-215",
+   "q": "Which escape sequence moves the cursor to the next line?",
+   "options": [
+    "\\n",
+    "\\t",
+    "\\\\",
+    "\\\""
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-216",
+   "q": "Which escape sequence is used to give a tab space?",
+   "options": [
+    "\\n",
+    "\\s",
+    "\\\\",
+    "\\t"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-217",
+   "q": "Which format specifier is used to print an integer?",
+   "options": [
+    "%f",
+    "%c",
+    "%d",
+    "%s"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-218",
+   "q": "Which format specifier is used to print a decimal (float) number?",
+   "options": [
+    "%d",
+    "%c",
+    "%f",
+    "%s"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-219",
+   "q": "Which format specifier is used to print a single character?",
+   "options": [
+    "%d",
+    "%c",
+    "%f",
+    "%s"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-220",
+   "q": "Which format specifier is used to print a string (text)?",
+   "options": [
+    "%s",
+    "%c",
+    "%d",
+    "%f"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-221",
+   "q": "Which symbol is used to write a single line comment in C?",
+   "options": [
+    "/* */",
+    "##",
+    "--",
+    "//"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-222",
+   "q": "Which of the following is used to write a multi line comment in C?",
+   "options": [
+    "// ... //",
+    "<!-- ... -->",
+    "## ... ##",
+    "/* ... */"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-223",
+   "q": "Which of the following is a valid variable name in C?",
+   "options": [
+    "2age",
+    "my age",
+    "age2",
+    "int"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-224",
+   "q": "Which of the following is the correct way to print Hello World?",
+   "options": [
+    "printf(Hello World);",
+    "printf(\"Hello World\");",
+    "Printf(\"Hello World\");",
+    "printf(\"Hello World\")"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-225",
+   "q": "In scanf(\"%d\", &age); what does the & symbol mean?",
+   "options": [
+    "Address of the variable",
+    "Value of the variable",
+    "Logical AND",
+    "Start of a comment"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-226",
+   "q": "Which function is used to take input from the user?",
+   "options": [
+    "scanf()",
+    "printf()",
+    "input()",
+    "get()"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-227",
+   "q": "Which data type is used to store whole numbers (without decimal)?",
+   "options": [
+    "float",
+    "char",
+    "decimal",
+    "int"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-228",
+   "q": "Is C a case-sensitive language?",
+   "options": [
+    "No, printf and PrintF are the same",
+    "Only variable names are case-sensitive",
+    "Yes, printf and PrintF are treated as different",
+    "Only keywords are case-sensitive"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-229",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%d\", 26);",
+   "options": [
+    "%d",
+    "26",
+    "26.000000",
+    "A"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-230",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"Hello\");\r\nprintf(\"World\");",
+   "options": [
+    "Hello World",
+    "HelloWorld",
+    "Hello and World on two separate lines",
+    "World Hello"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-231",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"Hello\\nWorld\");",
+   "options": [
+    "Hello and World on two separate lines",
+    "Hello World on the same line with a space",
+    "HelloWorld",
+    "Hello\\nWorld printed as it is"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-232",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%.2f\", 45.568);",
+   "options": [
+    "45.56",
+    "45.568",
+    "45.6",
+    "45.57"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-233",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%d %d %f %c\", 23, 34, 56.56, 'A');",
+   "options": [
+    "23 34 56.56 A",
+    "23 34 56 A",
+    "23 34 56.560000 A",
+    "23 34 56.560 A"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-234",
+   "q": "What happens when we write the following statement?\r\n\r\nprintf(Hello World);",
+   "options": [
+    "Prints Hello World",
+    "Prints Hello",
+    "Compile-time error, because without quotes C thinks Hello and World are variable names",
+    "Prints nothing"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-235",
+   "q": "If we remove #include<stdio.h> and still use printf(), what usually happens?",
+   "options": [
+    "The program runs perfectly with no message",
+    "The compiler shows a warning/error (implicit declaration of printf)",
+    "C automatically includes stdio.h",
+    "printf prints the text twice"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-236",
+   "q": "Which of the following lines contains a syntax error?",
+   "options": [
+    "int b = 10",
+    "int a = 5;",
+    "printf(\"Hi\");",
+    "return 0;"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-237",
+   "q": "Why does the following line give an error?\r\n\r\nPrintF(\"Hello World\");",
+   "options": [
+    "The semicolon is missing",
+    "The double quotes are missing",
+    "stdio.h is not allowed",
+    "C is case-sensitive, so PrintF is not the same as printf"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-238",
+   "q": "Why do we write &age in scanf(\"%d\", &age); ?",
+   "options": [
+    "It makes the value negative",
+    "It converts the value to float",
+    "It ends the input",
+    "It tells scanf the memory address where the input value should be stored"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-239",
+   "q": "What is the output of the following code?\r\n\r\nint age;\r\nage = 26;\r\nprintf(\"%d\", age);",
+   "options": [
+    "age",
+    "0",
+    "26",
+    "%d"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-240",
+   "q": "What is the output of the following code?\r\n\r\nint age = 26;\r\nint Age = 28;\r\nprintf(\"%d\", age);",
+   "options": [
+    "28",
+    "26",
+    "26 28",
+    "Error: duplicate variable"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-241",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%.3f\", 3.14159);",
+   "options": [
+    "3.142",
+    "3.141",
+    "3.14",
+    "3.1416"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-242",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%d%d\", 5, 10);",
+   "options": [
+    "510",
+    "5 10",
+    "15",
+    "5 and 10 on separate lines"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-243",
+   "q": "Which of the following is NOT a valid variable name in C?",
+   "options": [
+    "total_marks",
+    "_count",
+    "marks1",
+    "3rd_sub"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-244",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"He said \\\"Hi\\\"\");",
+   "options": [
+    "He said \\\"Hi\\\"",
+    "He said Hi",
+    "He said \"Hi\"",
+    "Compile-time error"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-245",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"C:\\\\new\");",
+   "options": [
+    "C:\\\\new",
+    "C:\\new",
+    "C: and ew on separate lines",
+    "C:new"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-246",
+   "q": "What is the output of the following code?\r\n\r\nfloat f = 3.5;\r\nprintf(\"%f\", f);",
+   "options": [
+    "3.5",
+    "3.500000",
+    "3.50",
+    "3"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-247",
+   "q": "Which is the correct way to write a single character constant in C?",
+   "options": [
+    "'A'",
+    "\"A\"",
+    "A",
+    "'AB'"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-248",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"A\");   // printf(\"B\");\r\n/* printf(\"C\"); */\r\nprintf(\"D\");",
+   "options": [
+    "ABCD",
+    "ACD",
+    "AB",
+    "AD"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-249",
+   "q": "What does the following scanf do?\r\n\r\nscanf(\"%d%d%d%d\", &v1, &v2, &v3, &v4);",
+   "options": [
+    "It reads only one integer",
+    "It reads four characters",
+    "It reads four integer values using one scanf",
+    "It gives an error because only one %d is allowed"
+   ],
+   "multi": false,
+   "marks": 2,
+   "difficulty": "Moderate",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-250",
+   "q": "What is the output of the following code if the user types 23 and presses Enter?\r\n\r\nint age;\r\nchar ch;\r\nscanf(\"%d\", &age);\r\nscanf(\"%c\", &ch);\r\nprintf(\"%d\", age);\r\nprintf(\"%c\", ch);\r\nprintf(\"Hello\");",
+   "options": [
+    "23Hello on the same line",
+    "Hello only",
+    "23 and then Hello on the next line",
+    "The program waits for a character and then prints"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-251",
+   "q": "In the program with scanf(\"%d\", &age); followed by scanf(\"%c\", &ch); why does the second scanf NOT wait for the user to type a character?",
+   "options": [
+    "scanf(\"%c\") cannot read characters",
+    "The newline left in the input buffer by the Enter key is read by %c",
+    "The & symbol is missing",
+    "The program has a compile-time error"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-252",
+   "q": "What is the output if the user types 26 A (with a space between) as input?\r\n\r\nint age;\r\nchar ch;\r\nscanf(\"%d\", &age);\r\nscanf(\"%c\", &ch);\r\nprintf(\"[%c]\", ch);",
+   "options": [
+    "[ ]  (a space inside the brackets)",
+    "[A]",
+    "[2]",
+    "[]"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-253",
+   "q": "What is the output if the user types 26 A (with a space between) as input?\r\n\r\nint age;\r\nchar ch;\r\nscanf(\"%d\", &age);\r\nscanf(\" %c\", &ch);\r\nprintf(\"[%c]\", ch);",
+   "options": [
+    "[ ]",
+    "[2]",
+    "[]",
+    "[A]"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-254",
+   "q": "Which of the following statements is TRUE about scanf and whitespace?",
+   "options": [
+    "%c skips leading whitespace but %d does not",
+    "None of the format specifiers skip whitespace",
+    "All format specifiers read whitespace as a value",
+    "%d and %f skip leading whitespace automatically, but %c does not"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-255",
+   "q": "What is wrong with the following code?\r\n\r\nint age;\r\nscanf(\"%d\", age);",
+   "options": [
+    "Nothing, the code is correct",
+    "%d should be %f",
+    "The & is missing, so scanf does not know where to store the value (may crash)",
+    "age must be declared as char"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-256",
+   "q": "What happens when the following statement is compiled?\r\n\r\nprintf(\"Hello World);",
+   "options": [
+    "It prints Hello World",
+    "Compile-time error, because the closing double quote is missing",
+    "It prints Hello World); as text",
+    "It prints nothing but compiles fine"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-257",
+   "q": "What is the mistake in the following statement?\r\n\r\nchar ch = \"A\";",
+   "options": [
+    "Double quotes make a string, a character needs single quotes 'A'",
+    "Nothing, it is correct",
+    "char cannot store letters",
+    "The semicolon is missing"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-258",
+   "q": "Why is the following statement wrong?\r\n\r\nint float = 5;",
+   "options": [
+    "float is a keyword and cannot be used as a variable name",
+    "5 is not a valid number",
+    "int cannot store 5",
+    "The & symbol is missing"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-259",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"Hi /* hello */\");",
+   "options": [
+    "Hi",
+    "Hi hello",
+    "Compile-time error",
+    "Hi /* hello */"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-260",
+   "q": "If the user types 10 20 30 40 as input, what is printed?\r\n\r\nint value1, value2, value3, value4;\r\nscanf(\"%d%d%d%d\", &value1, &value2, &value3, &value4);\r\nprintf(\"%d\", value3);",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-261",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%s %d\", \"Age\", 26);",
+   "options": [
+    "Age26",
+    "Age 26",
+    "%s %d",
+    "26 Age"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-262",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%d + %d = %d\", 2, 3, 2 + 3);",
+   "options": [
+    "5",
+    "2 + 3 = 5",
+    "2 + 3 = 2 + 3",
+    "2 3 5"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-263",
+   "q": "What is the output of the following code?\r\n\r\nint a = 5, b = 10;\r\na = b;\r\nb = a + 1;\r\nprintf(\"%d %d\", a, b);",
+   "options": [
+    "10 11",
+    "10 6",
+    "5 11",
+    "10 10"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-264",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%.1f\", 2.56);",
+   "options": [
+    "2.5",
+    "2.56",
+    "3",
+    "2.6"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-265",
+   "q": "How many lines does the following code print?\r\n\r\nprintf(\"Hello\\n\");\r\nprintf(\"World\\n\");\r\nprintf(\"C\");",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-266",
+   "q": "What is the output of the following code?\r\n\r\nint age = 26;\r\nint Age = 28;\r\nprintf(\"%d %d\", age, Age);",
+   "options": [
+    "26 26",
+    "28 28",
+    "26 28",
+    "28 26"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-267",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"Say \\\\n\");",
+   "options": [
+    "Say followed by a new line",
+    "Say \\n  (printed as text)",
+    "Say \\\\n",
+    "Compile-time error"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-268",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%d%c%d\", 1, 'x', 2);",
+   "options": [
+    "1x2",
+    "1 x 2",
+    "12x",
+    "x12"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-269",
+   "q": "What is the output of the following code?\r\n\r\nprintf(\"%f\", 45.56);",
+   "options": [
+    "45.56",
+    "45.6",
+    "45.560",
+    "45.560000"
+   ],
+   "multi": false,
+   "marks": 3,
+   "difficulty": "Hard",
+   "tag": "Basic"
+  },
+  {
+   "id": "c-language-270",
+   "q": "What is the output of this C code?\nint a = 10, b = 3;\nprintf(\"%d\", a / b);",
+   "options": [
+    "3",
+    "3.33",
+    "4",
+    "1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-271",
+   "q": "What is the value of 17 % 5 in C?",
+   "options": [
+    "3",
+    "2",
+    "3.4",
+    "12"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-272",
+   "q": "Which arithmetic operator gives the remainder of an integer division?",
+   "options": [
+    "/",
+    "*",
+    "%",
+    "^"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-273",
+   "q": "What is the value of the expression (5 > 3) in C?",
+   "options": [
+    "1",
+    "0",
+    "5",
+    "3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-274",
+   "q": "Which operator is used to test whether two values are equal in C?",
+   "options": [
+    "=",
+    "!=",
+    "==",
+    "=>"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-275",
+   "q": "What is the output?\nint a = 4, b = 9;\nprintf(\"%d\", a >= b);",
+   "options": [
+    "1",
+    "0",
+    "4",
+    "9"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-276",
+   "q": "What is the output?\nint x = 5;\nx += 3;\nprintf(\"%d\", x);",
+   "options": [
+    "5",
+    "3",
+    "8",
+    "53"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-277",
+   "q": "What is the output?\nint a = 6;\na *= 2;\nprintf(\"%d\", a);",
+   "options": [
+    "12",
+    "8",
+    "62",
+    "6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-278",
+   "q": "Which symbol is the simple assignment operator in C?",
+   "options": [
+    "=",
+    "==",
+    ":=",
+    "=>"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-279",
+   "q": "What is the result of (1 && 0) in C?",
+   "options": [
+    "1",
+    "-1",
+    "Compile error",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-280",
+   "q": "What is the value of !0 in C?",
+   "options": [
+    "1",
+    "0",
+    "-1",
+    "NULL"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-281",
+   "q": "Which logical operator returns true when at least one of its operands is true?",
+   "options": [
+    "&&",
+    "!",
+    "&",
+    "||"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-282",
+   "q": "What is the result of 5 & 3 in C?",
+   "options": [
+    "1",
+    "7",
+    "2",
+    "15"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-283",
+   "q": "What is the result of 5 | 3 in C?",
+   "options": [
+    "1",
+    "7",
+    "6",
+    "15"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-284",
+   "q": "What is the result of 1 << 3 in C?",
+   "options": [
+    "3",
+    "4",
+    "16",
+    "8"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-285",
+   "q": "What is the result of 16 >> 2 in C?",
+   "options": [
+    "8",
+    "32",
+    "2",
+    "4"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-286",
+   "q": "What is the output?\nint x = 5;\nx++;\nprintf(\"%d\", x);",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-287",
+   "q": "What is the output?\nint x = 5;\n--x;\nprintf(\"%d\", x);",
+   "options": [
+    "5",
+    "6",
+    "3",
+    "4"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-288",
+   "q": "What is the output?\nint a = 5;\nint b = a++;\nprintf(\"%d\", b);",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "10"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-289",
+   "q": "What is the output?\nint a = 5;\nint b = ++a;\nprintf(\"%d\", b);",
+   "options": [
+    "5",
+    "4",
+    "7",
+    "6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-290",
+   "q": "What is the output?\nprintf(\"%d\", 7 / 2 * 2);",
+   "options": [
+    "7",
+    "8",
+    "6",
+    "3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-291",
+   "q": "What is the output in C99 or later?\nprintf(\"%d\", -7 % 3);",
+   "options": [
+    "1",
+    "2",
+    "-2",
+    "-1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-292",
+   "q": "What is the output?\nprintf(\"%d\", 10 + 5 * 2 - 8 / 4);",
+   "options": [
+    "18",
+    "5",
+    "22",
+    "28"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-293",
+   "q": "What is the output?\nprintf(\"%d\", 3 < 5 < 2);",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-294",
+   "q": "What is the output?\nprintf(\"%d\", 5 == 5 == 5);",
+   "options": [
+    "1",
+    "5",
+    "0",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-295",
+   "q": "What is the output?\nint a = 10, b = 20;\nprintf(\"%d\", (a > b) - (a < b));",
+   "options": [
+    "0",
+    "1",
+    "-1",
+    "-10"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-296",
+   "q": "What is the output?\nint a = 5;\na *= 2 + 3;\nprintf(\"%d\", a);",
+   "options": [
+    "25",
+    "13",
+    "10",
+    "15"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-297",
+   "q": "What is the output?\nint a = 20;\na /= 3;\na -= 2;\nprintf(\"%d\", a);",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "4.67"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-298",
+   "q": "What is the output?\nint a, b;\na = (b = 3) + 2;\nprintf(\"%d %d\", a, b);",
+   "options": [
+    "5 5",
+    "5 3",
+    "3 3",
+    "3 5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-299",
+   "q": "What is the output?\nint a = 0, b = 5;\nif (a && b++) { }\nprintf(\"%d\", b);",
+   "options": [
+    "6",
+    "5",
+    "0",
+    "1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-300",
+   "q": "What is the output?\nprintf(\"%d\", (5 && 7) + (0 || 0) + !0);",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-301",
+   "q": "Which pair of operators performs short-circuit evaluation in C?",
+   "options": [
+    "& and |",
+    "&& and ||",
+    "! and ~",
+    "&& and &"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-302",
+   "q": "What is the output?\nprintf(\"%d\", 9 ^ 5);",
+   "options": [
+    "14",
+    "12",
+    "4",
+    "13"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-303",
+   "q": "What is the output?\nprintf(\"%d\", 100 >> 2);",
+   "options": [
+    "25",
+    "50",
+    "400",
+    "20"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-304",
+   "q": "What is the output?\nprintf(\"%d\", 7 << 3);",
+   "options": [
+    "21",
+    "24",
+    "56",
+    "70"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-305",
+   "q": "What is the output for a 32-bit int in two's complement?\nprintf(\"%d\", ~10);",
+   "options": [
+    "-10",
+    "11",
+    "-9",
+    "-11"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-306",
+   "q": "What is the output?\nint x = 5;\nint y = x++ + 2;\nprintf(\"%d %d\", x, y);",
+   "options": [
+    "6 7",
+    "5 7",
+    "6 8",
+    "7 6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-307",
+   "q": "What is the output?\nint x = 5;\nint y = ++x * 2;\nprintf(\"%d\", y);",
+   "options": [
+    "10",
+    "11",
+    "14",
+    "12"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-308",
+   "q": "What is the output?\nint a = 10;\na--;\n--a;\na++;\nprintf(\"%d\", a);",
+   "options": [
+    "8",
+    "10",
+    "11",
+    "9"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-309",
+   "q": "What is the output?\nint i = 0;\nwhile (i++ < 3);\nprintf(\"%d\", i);",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-310",
+   "q": "What is the output in C?\nunsigned char c = 255;\nc++;\nprintf(\"%d\", c);",
+   "options": [
+    "256",
+    "255",
+    "-1",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-311",
+   "q": "What is the output?\nint a = 5, b = 2;\nfloat c = a / b;\nprintf(\"%.1f\", c);",
+   "options": [
+    "2.5",
+    "3.0",
+    "2.0",
+    "0.0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-312",
+   "q": "What is the output?\nprintf(\"%d\", 10 - 4 - 3 * 2 % 4 + 8 / 3);",
+   "options": [
+    "4",
+    "8",
+    "6",
+    "10"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-313",
+   "q": "What is the output in C?\nprintf(\"%d\", 0.1 + 0.2 == 0.3);",
+   "options": [
+    "1",
+    "Undefined",
+    "Compile error",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-314",
+   "q": "What is the output in C?\nunsigned int a = 1;\nint b = -1;\nprintf(\"%d\", a > b);",
+   "options": [
+    "1",
+    "0",
+    "-1",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-315",
+   "q": "What is the output?\nint x = 5;\nif (x = 0) printf(\"Yes\");\nelse printf(\"No\");\nprintf(\"%d\", x);",
+   "options": [
+    "Yes5",
+    "No5",
+    "No0",
+    "Yes0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-316",
+   "q": "What is the output?\nint a = 5, b = 3;\na *= b += 2;\nprintf(\"%d %d\", a, b);",
+   "options": [
+    "15 5",
+    "25 5",
+    "25 3",
+    "10 5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-317",
+   "q": "What is the output?\nint x = 7;\nx <<= 2;\nx ^= 5;\nprintf(\"%d\", x);",
+   "options": [
+    "25",
+    "28",
+    "23",
+    "35"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-318",
+   "q": "What is the output?\nint a = 6, b = 3;\na ^= b;\nb ^= a;\na ^= b;\nprintf(\"%d %d\", a, b);",
+   "options": [
+    "6 3",
+    "5 6",
+    "0 0",
+    "3 6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-319",
+   "q": "What is the output?\nint a = 0, b = 5;\nif (a && b++) { }\nif (a & b++) { }\nprintf(\"%d\", b);",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-320",
+   "q": "What is the output?\nint x = 1, y = 1, z;\nz = x++ && y-- || ++x;\nprintf(\"%d %d %d\", x, y, z);",
+   "options": [
+    "3 0 1",
+    "2 1 1",
+    "2 0 2",
+    "2 0 1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-321",
+   "q": "What is the output?\nprintf(\"%d\", !(5 > 3) || (2 && !0) && 0);",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "-1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-322",
+   "q": "What is the output?\nprintf(\"%d\", 5 & 6 | 5 ^ 6);",
+   "options": [
+    "3",
+    "4",
+    "7",
+    "1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-323",
+   "q": "What is the output?\nprintf(\"%d\", 40 & (40 - 1));",
+   "options": [
+    "32",
+    "8",
+    "39",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-324",
+   "q": "What is the output?\nint n = 29, count = 0;\nwhile (n) {\n    n &= (n - 1);\n    count++;\n}\nprintf(\"%d\", count);",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-325",
+   "q": "What is the output?\nprintf(\"%d\", 0xF0 >> 4 & 0x3);",
+   "options": [
+    "15",
+    "0",
+    "12",
+    "3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-326",
+   "q": "What is the output?\nint a = 5, b = 5;\nint x = a++ + ++b;\nprintf(\"%d %d %d\", a, b, x);",
+   "options": [
+    "6 6 10",
+    "6 6 11",
+    "5 6 11",
+    "6 5 11"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-327",
+   "q": "What is the output?\nint i = 5;\nprintf(\"%d\", i++);\nprintf(\"%d\", ++i);",
+   "options": [
+    "56",
+    "57",
+    "66",
+    "67"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-328",
+   "q": "What is the output?\nint a = 3, b = 4;\nint c = a++ * --b;\nprintf(\"%d %d %d\", a, b, c);",
+   "options": [
+    "4 3 12",
+    "4 3 9",
+    "3 3 9",
+    "4 4 12"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-329",
+   "q": "What is the output?\nint i = 1, sum = 0;\nfor (; i <= 3; ++i) sum += i++;\nprintf(\"%d %d\", sum, i);",
+   "options": [
+    "4 5",
+    "6 4",
+    "3 4",
+    "6 5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Operator"
+  },
+  {
+   "id": "c-language-330",
+   "q": "Which data type is used to store whole numbers in C?",
+   "options": [
+    "float",
+    "int",
+    "double",
+    "void"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-331",
+   "q": "What is the typical size of an int on most modern C compilers?",
+   "options": [
+    "2 bytes",
+    "8 bytes",
+    "1 byte",
+    "4 bytes"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-332",
+   "q": "Which format specifier is used to print an int value with printf?",
+   "options": [
+    "%f",
+    "%c",
+    "%d",
+    "%s"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-333",
+   "q": "Which data type is used to store a single character in C?",
+   "options": [
+    "char",
+    "string",
+    "int[]",
+    "text"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-334",
+   "q": "Which format specifier is used to print a float value with printf?",
+   "options": [
+    "%d",
+    "%c",
+    "%i",
+    "%f"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-335",
+   "q": "What is the output?\nchar c = 'A';\nprintf(\"%d\", c);",
+   "options": [
+    "A",
+    "65",
+    "97",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-336",
+   "q": "What is the output?\nint x = 3.7;\nprintf(\"%d\", x);",
+   "options": [
+    "3",
+    "4",
+    "3.7",
+    "3.70"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-337",
+   "q": "What is the output?\nprintf(\"%zu\", sizeof(char));",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "8"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-338",
+   "q": "Which data type gives more precision than float for decimal numbers?",
+   "options": [
+    "int",
+    "char",
+    "long",
+    "double"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-339",
+   "q": "How many bytes does a long long occupy on most modern compilers?",
+   "options": [
+    "8 bytes",
+    "4 bytes",
+    "2 bytes",
+    "16 bytes"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-340",
+   "q": "What is the output?\nprintf(\"%c\", 65);",
+   "options": [
+    "65",
+    "A",
+    "a",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-341",
+   "q": "What is the output?\nchar c = 'a' + 1;\nprintf(\"%c\", c);",
+   "options": [
+    "a",
+    "c",
+    "b",
+    "98"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-342",
+   "q": "What is the output?\nint a = 7, b = 2;\nfloat r = (float)a / b;\nprintf(\"%.1f\", r);",
+   "options": [
+    "3.0",
+    "3.5",
+    "4.0",
+    "3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-343",
+   "q": "What is the output on a typical system?\nprintf(\"%zu %zu\", sizeof(float), sizeof(double));",
+   "options": [
+    "4 4",
+    "8 8",
+    "8 4",
+    "4 8"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-344",
+   "q": "What is the output?\nint x = 'A' + 2;\nprintf(\"%d\", x);",
+   "options": [
+    "67",
+    "C",
+    "A2",
+    "65"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-345",
+   "q": "What is the output?\nint x = 5 / 2.0;\nprintf(\"%d\", x);",
+   "options": [
+    "2.5",
+    "3",
+    "2",
+    "2.0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-346",
+   "q": "What is the output?\nchar c = 'z';\nc = c - 'a';\nprintf(\"%d\", c);",
+   "options": [
+    "26",
+    "25",
+    "122",
+    "24"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-347",
+   "q": "What is the output?\nint x = 10;\nfloat y = 3;\nprintf(\"%.2f\", x / y);",
+   "options": [
+    "3",
+    "3.00",
+    "3.34",
+    "3.33"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-348",
+   "q": "What is the output?\nprintf(\"%f\", 1.5f);",
+   "options": [
+    "1.5",
+    "1.50",
+    "1.500000",
+    "1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-349",
+   "q": "What is the maximum value of a signed 32-bit int?",
+   "options": [
+    "2147483648",
+    "4294967295",
+    "32767",
+    "2147483647"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-350",
+   "q": "What is the output on a typical system (8-bit signed char, wrap-around on overflow)?\nsigned char c = 127;\nc++;\nprintf(\"%d\", c);",
+   "options": [
+    "128",
+    "-128",
+    "127",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-351",
+   "q": "What is the output?\nint a = 1000000;\nlong long b = (long long)a * a;\nprintf(\"%lld\", b);",
+   "options": [
+    "1000000000000",
+    "1000000",
+    "0",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-352",
+   "q": "What is the output?\nfloat f = 16777217;\nprintf(\"%.0f\", f);",
+   "options": [
+    "16777217",
+    "16777218",
+    "16777220",
+    "16777216"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-353",
+   "q": "What is the output?\nfloat f = 0.1f;\ndouble d = 0.1;\nprintf(\"%d\", f == d);",
+   "options": [
+    "1",
+    "0",
+    "0.1",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-354",
+   "q": "What is the output? (assume 4-byte int)\nchar c = 'A';\nprintf(\"%zu %zu\", sizeof(c), sizeof('A'));",
+   "options": [
+    "1 1",
+    "4 4",
+    "4 1",
+    "1 4"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-355",
+   "q": "What is the output? (assume 32-bit int)\nunsigned int u = 0;\nu--;\nprintf(\"%u\", u);",
+   "options": [
+    "4294967295",
+    "-1",
+    "0",
+    "4294967296"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-356",
+   "q": "What is the output?\nchar c = 65;\nc += 1.9;\nprintf(\"%c\", c);",
+   "options": [
+    "A",
+    "C",
+    "Compile error",
+    "B"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-357",
+   "q": "What is the output?\nint x = 7;\nprintf(\"%.1f\", x / 2 * 2.0);",
+   "options": [
+    "7.0",
+    "6.5",
+    "6.0",
+    "7"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-358",
+   "q": "What is the output?\nlong long x = 1LL << 40;\nprintf(\"%lld\", x);",
+   "options": [
+    "1099511627776",
+    "1099511627775",
+    "1048576",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-359",
+   "q": "What is the output?\ndouble d = 5 / 2;\nprintf(\"%.1f\", d);",
+   "options": [
+    "2.5",
+    "3.0",
+    "2.0",
+    "0.0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Data Types"
+  },
+  {
+   "id": "c-language-360",
+   "q": "Which of the following correctly declares an integer array of 5 elements in C?",
+   "options": [
+    "int a[5];",
+    "int[5] a;",
+    "array int a(5);",
+    "int a{5};"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-361",
+   "q": "What is the index of the first element of an array in C?",
+   "options": [
+    "1",
+    "0",
+    "-1",
+    "It depends on the compiler"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-362",
+   "q": "If an array is declared as int a[10];, what is the index of its last element?",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "8"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-363",
+   "q": "What is an array in C?",
+   "options": [
+    "A collection of elements of the same data type stored in contiguous memory locations",
+    "A collection of elements of different data types stored at random locations",
+    "A single variable that stores exactly one value",
+    "A function that stores many values"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-364",
+   "q": "What is the output?\nint a[5] = {10, 20, 30, 40, 50};\nprintf(\"%d\", a[2]);",
+   "options": [
+    "20",
+    "40",
+    "30",
+    "10"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-365",
+   "q": "What is the output?\nint a[5] = {10, 20, 30, 40, 50};\nprintf(\"%d\", a[0] + a[4]);",
+   "options": [
+    "50",
+    "60",
+    "90",
+    "40"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-366",
+   "q": "What is the output?\nint a[5] = {1, 2};\nprintf(\"%d %d %d\", a[1], a[2], a[4]);",
+   "options": [
+    "2 garbage garbage",
+    "1 2 0",
+    "2 0 0",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-367",
+   "q": "What is the output?\nint a[] = {4, 8, 12, 16};\nprintf(\"%zu\", sizeof(a) / sizeof(a[0]));",
+   "options": [
+    "4",
+    "16",
+    "3",
+    "5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-368",
+   "q": "How many bytes does int a[10]; occupy if an int takes 4 bytes?",
+   "options": [
+    "40",
+    "10",
+    "4",
+    "14"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-369",
+   "q": "What is the output?\nfloat f[3] = {1.5, 2.5, 3.5};\nprintf(\"%.1f\", f[1]);",
+   "options": [
+    "1.5",
+    "3.5",
+    "2.0",
+    "2.5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-370",
+   "q": "What is the output?\nint a[3];\na[0] = 5;\na[1] = 10;\na[2] = a[0] + a[1];\nprintf(\"%d\", a[2]);",
+   "options": [
+    "15",
+    "5",
+    "10",
+    "Garbage value"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-371",
+   "q": "Which loop correctly visits every element of int a[5]; exactly once?",
+   "options": [
+    "for (i = 1; i <= 5; i++)",
+    "for (i = 0; i <= 5; i++)",
+    "for (i = 1; i < 5; i++)",
+    "for (i = 0; i < 5; i++)"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-372",
+   "q": "What is the output?\nint a[4] = {1, 2, 3, 4};\nint sum = 0;\nfor (int i = 0; i < 4; i++) {\n    sum = sum + a[i];\n}\nprintf(\"%d\", sum);",
+   "options": [
+    "10",
+    "4",
+    "24",
+    "6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-373",
+   "q": "What is the output?\nint a[5] = {2, 4, 6, 8, 10};\nfor (int i = 0; i < 5; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "10 8 6 4 2",
+    "2 4 6 8 10",
+    "2 4 6 8",
+    "4 6 8 10"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-374",
+   "q": "What happens when a program accesses a[10] for an array declared as int a[10];?",
+   "options": [
+    "The compiler always reports an error",
+    "It always returns 0",
+    "It returns the last element",
+    "Undefined behaviour, because the index is out of bounds"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-375",
+   "q": "Which of the following is a valid way to initialize an array of 3 floats?",
+   "options": [
+    "float f[3] = [1.1, 2.2, 3.3];",
+    "float f(3) = {1.1, 2.2, 3.3};",
+    "float[3] f = {1.1, 2.2, 3.3};",
+    "float f[3] = {1.1, 2.2, 3.3};"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-376",
+   "q": "What is the output?\nint a[5] = {0};\nprintf(\"%d\", a[3]);",
+   "options": [
+    "3",
+    "0",
+    "Garbage value",
+    "Compile error"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-377",
+   "q": "What is the output?\nint a[3] = {5, 10, 15};\na[1] = 20;\nprintf(\"%d\", a[1]);",
+   "options": [
+    "10",
+    "5",
+    "15",
+    "20"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-378",
+   "q": "Can the size of a normal array in C be changed after it is declared?",
+   "options": [
+    "Yes, by writing a.size = 10;",
+    "Yes, by assigning a[] = 10;",
+    "No, the size is fixed once the array is declared",
+    "Only for float arrays"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-379",
+   "q": "In the declaration int a[5];, what does the array name a represent in most expressions?",
+   "options": [
+    "The value of a[0]",
+    "The sum of all elements",
+    "The number of elements",
+    "The address of the first element a[0]"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Basic",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-380",
+   "q": "What is the output?\nint a[5] = {3, 9, 2, 7, 5};\nint max = a[0];\nfor (int i = 1; i < 5; i++) {\n    if (a[i] > max) {\n        max = a[i];\n    }\n}\nprintf(\"%d\", max);",
+   "options": [
+    "3",
+    "5",
+    "9",
+    "7"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-381",
+   "q": "What is the output?\nint a[5] = {8, 3, 6, 1, 9};\nint min = a[0];\nfor (int i = 1; i < 5; i++) {\n    if (a[i] < min) {\n        min = a[i];\n    }\n}\nprintf(\"%d\", min);",
+   "options": [
+    "8",
+    "3",
+    "9",
+    "1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-382",
+   "q": "What is the output?\nint a[7] = {4, 7, 10, 13, 16, 19, 22};\nint count = 0;\nfor (int i = 0; i < 7; i++) {\n    if (a[i] % 2 == 0) {\n        count++;\n    }\n}\nprintf(\"%d\", count);",
+   "options": [
+    "4",
+    "3",
+    "7",
+    "5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-383",
+   "q": "What is the output?\nint a[5] = {10, 20, 30, 40, 50};\nint key = 40, pos = -1;\nfor (int i = 0; i < 5; i++) {\n    if (a[i] == key) {\n        pos = i;\n        break;\n    }\n}\nprintf(\"%d\", pos);",
+   "options": [
+    "4",
+    "40",
+    "3",
+    "-1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-384",
+   "q": "How many comparisons does linear search make to find 30 in the array {10, 20, 30, 40, 50}?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-385",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nfor (int i = 4; i >= 0; i--) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "1 2 3 4 5",
+    "5 4 3 2",
+    "5 4 3 2 1",
+    "4 3 2 1 0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-386",
+   "q": "What is the output?\nint a[4] = {10, 20, 30, 45};\nint sum = 0;\nfor (int i = 0; i < 4; i++) {\n    sum += a[i];\n}\nfloat avg = sum / 4.0;\nprintf(\"%.2f\", avg);",
+   "options": [
+    "26.25",
+    "26",
+    "26.00",
+    "105.00"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-387",
+   "q": "What is the output?\nint a[6] = {10, 20, 30, 40, 50};\nint pos = 2, val = 25;\nfor (int i = 5; i > pos; i--) {\n    a[i] = a[i - 1];\n}\na[pos] = val;\nfor (int i = 0; i < 6; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "10 20 25 40 50 0",
+    "10 20 25 30 40 50",
+    "10 25 30 40 50 0",
+    "25 10 20 30 40 50"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-388",
+   "q": "When inserting a new element at position pos in an array that has free space, what must be done first?",
+   "options": [
+    "Write the new value at pos immediately",
+    "Shift the elements from pos onward one place to the right, starting from the last element",
+    "Shift the elements one place to the left",
+    "Reverse the whole array"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-389",
+   "q": "What is the output?\nint a[5] = {10, 20, 30, 40, 50};\nint pos = 1;\nfor (int i = pos; i < 4; i++) {\n    a[i] = a[i + 1];\n}\nfor (int i = 0; i < 4; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "10 20 30 40",
+    "10 30 40 50",
+    "20 30 40 50",
+    "10 30 30 40"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-390",
+   "q": "What is the output?\nint a[3] = {1, 2, 3};\nint b[3];\nfor (int i = 0; i < 3; i++) {\n    b[i] = a[i];\n}\nb[0] = 9;\nprintf(\"%d %d\", a[0], b[0]);",
+   "options": [
+    "9 9",
+    "1 1",
+    "1 9",
+    "9 1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-391",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nprintf(\"%d\", *(a + 2));",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-392",
+   "q": "What is the output?\nint a[4] = {1, 2, 3, 4};\nint t = a[0];\na[0] = a[3];\na[3] = t;\nfor (int i = 0; i < 4; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "1 2 3 4",
+    "4 2 3 1",
+    "4 2 3 4",
+    "1 2 3 1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-393",
+   "q": "What is the output?\nint a[7] = {7, 3, 9, 1, 5, 8, 6};\nint idx = 0;\nfor (int i = 1; i < 7; i++) {\n    if (a[i] < a[idx]) {\n        idx = i;\n    }\n}\nprintf(\"%d\", idx);",
+   "options": [
+    "3",
+    "1",
+    "7",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-394",
+   "q": "What is the output?\nfloat f[3] = {1.5, 2.5, 3.0};\nfloat s = 0;\nfor (int i = 0; i < 3; i++) {\n    s += f[i];\n}\nprintf(\"%.1f\", s);",
+   "options": [
+    "6.0",
+    "7",
+    "7.0",
+    "7.5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-395",
+   "q": "What is the output?\nint a[5] = {5, 10, 15, 20, 25};\nint i = 0;\nwhile (i < 5) {\n    if (a[i] > 12) {\n        break;\n    }\n    i++;\n}\nprintf(\"%d\", i);",
+   "options": [
+    "15",
+    "3",
+    "5",
+    "2"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-396",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nfor (int i = 0; i < 5; i++) {\n    a[i] = a[i] * a[i];\n}\nprintf(\"%d\", a[3] + a[4]);",
+   "options": [
+    "41",
+    "9",
+    "25",
+    "16"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-397",
+   "q": "What is the output?\nint a[5] = {3, 1, 4, 1, 5};\nint count = 0;\nfor (int i = 0; i < 5; i++) {\n    if (a[i] == 1) {\n        count++;\n    }\n}\nprintf(\"%d\", count);",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "2"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-398",
+   "q": "What is the output?\nint a[5] = {1, 3, 5, 4, 6};\nint sorted = 1;\nfor (int i = 0; i < 4; i++) {\n    if (a[i] > a[i + 1]) {\n        sorted = 0;\n    }\n}\nprintf(\"%d\", sorted);",
+   "options": [
+    "1",
+    "4",
+    "5",
+    "0"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-399",
+   "q": "What is the output?\nint a[5] = {2, 4, 6, 8, 10};\nint sum = 0;\nfor (int i = 0; i < 5; i++) {\n    if (i % 2 == 0) {\n        sum += a[i];\n    }\n}\nprintf(\"%d\", sum);",
+   "options": [
+    "18",
+    "12",
+    "30",
+    "20"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Moderate",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-400",
+   "q": "What is the output?\nvoid modify(int arr[]) {\n    arr[0] = 99;\n}\nint a[3] = {1, 2, 3};\nmodify(a);\nprintf(\"%d\", a[0]);",
+   "options": [
+    "1",
+    "0",
+    "Compile error",
+    "99"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-401",
+   "q": "What is the output? (assume a 64-bit system with 4-byte int)\nvoid show(int arr[]) {\n    printf(\"%zu\", sizeof(arr));\n}\nint a[10];\nshow(a);",
+   "options": [
+    "40",
+    "4",
+    "8",
+    "10"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-402",
+   "q": "What is the output?\nint a[5];\nprintf(\"%ld\", (long)(&a[4] - &a[1]));",
+   "options": [
+    "12",
+    "4",
+    "3",
+    "1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-403",
+   "q": "What is the output?\nint a[5] = {5, 1, 4, 2, 8};\nfor (int j = 0; j < 4; j++) {\n    if (a[j] > a[j + 1]) {\n        int t = a[j];\n        a[j] = a[j + 1];\n        a[j + 1] = t;\n    }\n}\nfor (int i = 0; i < 5; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "1 2 4 5 8",
+    "5 1 4 2 8",
+    "1 5 4 2 8",
+    "1 4 2 5 8"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-404",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nint n = 5;\nfor (int i = 0; i < n; i++) {\n    int t = a[i];\n    a[i] = a[n - 1 - i];\n    a[n - 1 - i] = t;\n}\nfor (int i = 0; i < n; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "5 4 3 2 1",
+    "1 2 3 4 5",
+    "5 4 3 4 5",
+    "1 2 3 2 1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-405",
+   "q": "What is the output?\nint a[7] = {2, 4, 6, 8, 10, 12, 14};\nint key = 12, low = 0, high = 6, steps = 0;\nwhile (low <= high) {\n    int mid = (low + high) / 2;\n    steps++;\n    if (a[mid] == key) {\n        break;\n    } else if (a[mid] < key) {\n        low = mid + 1;\n    } else {\n        high = mid - 1;\n    }\n}\nprintf(\"%d\", steps);",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-406",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nfor (int i = 1; i < 5; i++) {\n    a[i] += a[i - 1];\n}\nprintf(\"%d %d\", a[2], a[4]);",
+   "options": [
+    "3 5",
+    "6 15",
+    "3 9",
+    "6 10"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-407",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nint first = a[0];\nfor (int i = 0; i < 4; i++) {\n    a[i] = a[i + 1];\n}\na[4] = first;\nfor (int i = 0; i < 5; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "2 3 4 5 1",
+    "5 1 2 3 4",
+    "2 3 4 5 5",
+    "1 2 3 4 5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-408",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nfor (int i = 1; i < 5; i++) {\n    a[i] = a[i - 1];\n}\nfor (int i = 0; i < 5; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "1 1 2 3 4",
+    "1 2 3 4 5",
+    "5 1 2 3 4",
+    "1 1 1 1 1"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-409",
+   "q": "What is the output?\nint a[6] = {12, 35, 1, 10, 34, 1};\nint first = a[0], second = -1;\nfor (int i = 1; i < 6; i++) {\n    if (a[i] > first) {\n        second = first;\n        first = a[i];\n    } else if (a[i] > second && a[i] != first) {\n        second = a[i];\n    }\n}\nprintf(\"%d\", second);",
+   "options": [
+    "35",
+    "34",
+    "12",
+    "10"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-410",
+   "q": "What is the output?\nint a[6] = {1, 2, 2, 3, 3, 3};\nint dup = 0;\nfor (int i = 1; i < 6; i++) {\n    if (a[i] == a[i - 1]) {\n        dup++;\n    }\n}\nprintf(\"%d\", dup);",
+   "options": [
+    "2",
+    "5",
+    "6",
+    "3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-411",
+   "q": "What is the output?\nfloat f[4] = {1.5, 2.5, 3.5, 4.5};\nint s = 0;\nfor (int i = 0; i < 4; i++) {\n    s += f[i];\n}\nprintf(\"%d\", s);",
+   "options": [
+    "12",
+    "11",
+    "10",
+    "13"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-412",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nint *p = a;\np++;\nprintf(\"%d %d\", *p, *(p + 2));",
+   "options": [
+    "1 3",
+    "2 3",
+    "2 4",
+    "1 4"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-413",
+   "q": "What is the output?\nint a[3] = {1, 3, 5}, b[3] = {2, 4, 6}, c[6];\nint i = 0, j = 0, k = 0;\nwhile (i < 3 && j < 3) {\n    if (a[i] < b[j]) {\n        c[k++] = a[i++];\n    } else {\n        c[k++] = b[j++];\n    }\n}\nprintf(\"%d %d %d\", i, j, k);",
+   "options": [
+    "3 2 5",
+    "3 3 6",
+    "2 3 5",
+    "3 2 6"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-414",
+   "q": "What is the output?\nint a[6] = {1, 2, 1, 3, 2, 1};\nint freq[4] = {0};\nfor (int i = 0; i < 6; i++) {\n    freq[a[i]]++;\n}\nprintf(\"%d %d %d\", freq[1], freq[2], freq[3]);",
+   "options": [
+    "3 2 1",
+    "1 2 3",
+    "2 2 2",
+    "3 1 2"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-415",
+   "q": "What is the output?\nint a[5] = {5, 3, 4, 1, 2};\nfor (int i = 1; i <= 2; i++) {\n    int key = a[i];\n    int j = i - 1;\n    while (j >= 0 && a[j] > key) {\n        a[j + 1] = a[j];\n        j--;\n    }\n    a[j + 1] = key;\n}\nfor (int i = 0; i < 5; i++) {\n    printf(\"%d \", a[i]);\n}",
+   "options": [
+    "3 5 4 1 2",
+    "1 2 3 4 5",
+    "3 4 1 5 2",
+    "3 4 5 1 2"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-416",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 2, 5};\nint k = 0;\nfor (int i = 0; i < 5; i++) {\n    if (a[i] != 2) {\n        a[k++] = a[i];\n    }\n}\nprintf(\"%d %d\", k, a[1]);",
+   "options": [
+    "5 2",
+    "3 3",
+    "3 2",
+    "2 3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-417",
+   "q": "What is the output?\nint a[5] = {4, 3, 2, 1, 0};\nprintf(\"%d\", a[a[a[1]]]);",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-418",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nint *p = &a[4];\nprintf(\"%d %d\", p[-1], *(p - 3));",
+   "options": [
+    "5 3",
+    "4 2",
+    "3 2",
+    "4 3"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  },
+  {
+   "id": "c-language-419",
+   "q": "What is the output?\nint a[5] = {1, 2, 3, 4, 5};\nint target = 6, count = 0;\nfor (int i = 0; i < 5; i++) {\n    for (int j = i + 1; j < 5; j++) {\n        if (a[i] + a[j] == target) {\n            count++;\n        }\n    }\n}\nprintf(\"%d\", count);",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "5"
+   ],
+   "multi": false,
+   "marks": 1,
+   "difficulty": "Hard",
+   "tag": "Array"
+  }
+ ]
+}
